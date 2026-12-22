@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="style.css"></head><body class="hal">
+<link rel="stylesheet" href="style.css?v=2"></head><body class="hal" data-u="innova-zenix-hybrid.html">
 <div class="demo">Preview desain. Semua harga, promo, spesifikasi, dan alamat adalah data contoh.</div>
 <div class="info"><div class="w"><span>Telepon (021) 555-0188</span><span>Senin sampai Sabtu, 08.00 sampai 17.00</span><span>Jl. Contoh Raya No. 88, Jakarta Selatan</span></div></div>
 <header><div class="w"><a class="logo" href="index.html#atas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16v-4l3-6h12l3 6v4zM3 12h18M5 16v3M19 16v3M7 14h1M16 14h1"/></svg><span>Sales<br><em>Toyota Jaya</em></span></a>
@@ -14,30 +14,8 @@
 
 <button class="btn o" data-w="test">Test drive</button><button class="btn" data-w="chat">Chat sales</button>
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button></div></header>
-<main id="atas">
-<div class="w jejak"><a href="index.html">Beranda</a> / <a href="index.html#mobil">Mobil</a> / Innova Zenix Hybrid</div>
-<section class="du"><div class="w">
-<div class="ki"><div class="foto"><img id="besar" alt=""></div><div class="mini" id="mini" role="group" aria-label="Pilih foto"></div><ul class="cepat" id="cp"></ul></div>
-<div class="beli"><span class="tag">Hybrid</span><h1>Toyota Innova Zenix <em>Hybrid</em></h1><p class="soft">MPV keluarga 7 penumpang dengan tenaga bensin dan listrik, tanpa perlu dicas.</p>
-<fieldset><legend>Tipe</legend><div class="tp" id="tp"></div></fieldset>
-<fieldset><legend>Warna: <span id="wn"></span></legend><div class="wr" id="wr"></div></fieldset>
-<p class="hr" style="margin-top:20px"><small>Harga contoh, OTR Jakarta</small><span id="hr" aria-live="polite"></span></p><p class="soft" id="ci"></p>
-<div class="bt"><button class="btn" id="minta">Minta penawaran</button><button class="btn o" data-w="test">Jadwalkan test drive</button></div><p class="note">Foto dapat berbeda dari tipe dan warna yang dipilih. Stok dan harga akhir dikonfirmasi lewat chat.</p></div></div></section>
-<section class="prod"><div class="w"><div class="mid"><h2>Kenapa memilih <em>Zenix Hybrid</em></h2></div><div class="ung">
-<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3L5 13.500h6L10 21l8-10.500h-6z"/></svg><h3>Mesin dan motor listrik</h3><p>Motor listrik membantu mesin saat mulai jalan dan di kemacetan.</p></article>
-<article><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="15" height="10" rx="2.500"/><path d="M21 10.500v3M7 10.500v3M10.500 10.500v3"/></svg><h3>Tidak perlu dicas</h3><p>Baterai terisi sendiri dari mesin dan saat pengereman.</p></article>
-<article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.500"/><path d="M2.500 20a6.500 6.500 0 0 1 13 0M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.500a6.500 6.500 0 0 1 3.500 5.500"/></svg><h3>Kabin tiga baris</h3><p>Muat sampai 7 orang untuk harian dan perjalanan luar kota.</p></article>
-<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7.500 3v5.500c0 4.700-3.200 8-7.500 9.500-4.300-1.500-7.500-4.800-7.500-9.500V6z"/><path d="M8.800 12l2.300 2.300 4.300-4.500"/></svg><h3>Toyota Safety Sense</h3><p>Fitur bantuan pengemudi, tersedia di tipe Q.</p></article></div></div></section>
-<section id="spek"><div class="w"><div class="mid"><h2>Spesifikasi dan <em>beda tipe</em></h2><p class="soft">Kolom merah adalah tipe yang sedang Anda pilih.</p></div><div class="tb" tabindex="0" role="region" aria-label="Tabel spesifikasi"><table id="tabel"></table></div><p class="note" style="margin-top:14px">Data contoh untuk preview. Cocokkan dengan brosur resmi Toyota sebelum dipakai.</p></div></section>
-<section class="sim" id="kredit"><div class="w"><div class="l"><h2>Simulasi kredit <em>Zenix Hybrid</em></h2>
-<div class="f"><label for="sm">Tipe</label><select id="sm"></select></div>
-<div class="f"><div><label for="dp">Uang muka</label><span id="dpv"></span></div><input type="range" id="dp" min="10" max="70" step="5" value="25"></div>
-<div class="f"><span id="tl">Tenor (tahun)</span><div class="ten" id="ten" role="group" aria-labelledby="tl"></div></div>
-<div class="f"><div><label for="bg">Bunga flat per tahun</label><span id="bgv"></span></div><input type="range" id="bg" min="0" max="10" step="0.5" value="5"></div></div>
-<div class="out">Perkiraan cicilan per bulan<div class="big" id="cic" aria-live="polite"></div><dl><div><dt>Harga mobil</dt><dd id="o1"></dd></div><div><dt>Uang muka</dt><dd id="o2"></dd></div><div><dt>Pokok pinjaman</dt><dd id="o3"></dd></div><div><dt>Total bunga</dt><dd id="o4"></dd></div></dl><button class="btn" id="kirim">Kirim simulasi ke sales</button><p class="note">Bunga hanya asumsi. Belum termasuk asuransi, provisi, dan biaya admin.</p></div></div></section>
-<section><div class="w"><div class="mid"><h2>Bandingkan dengan <em>mobil lain</em></h2></div><div id="lain"></div></div></section>
-</main>
-<footer id="tentang"><div class="w"><div class="ajak"><div><h2>Siap membawa pulang Innova Zenix?</h2><p>Ceritakan kebutuhan dan anggaran Anda. Saya bantu pilihkan mobil dan hitungkan cicilannya.</p><button class="btn" data-w="chat">Chat sales sekarang</button><button class="btn k" data-w="test">Jadwalkan test drive</button></div><img src="img/unit/innova-zenix-hybrid.webp" alt="Toyota Innova Zenix Hybrid putih" width="312" height="180" loading="lazy"></div>
+<main id="atas"><noscript><p class="w">Aktifkan JavaScript untuk melihat detail Toyota Innova Zenix Hybrid.</p></noscript></main>
+<footer id="tentang"><div class="w"><div class="ajak"><div><h2>Siap membawa pulang Innova Zenix Hybrid?</h2><p>Ceritakan kebutuhan dan anggaran Anda. Saya bantu pilihkan mobil dan hitungkan cicilannya.</p><button class="btn" data-w="chat">Chat sales sekarang</button><button class="btn k" data-w="test">Jadwalkan test drive</button></div><img src="img/unit/innova-zenix-hybrid.webp" alt="Toyota Innova Zenix Hybrid" width="312" height="180" loading="lazy"></div>
 <div class="kol"><div><h3>Sales Toyota Jaya</h3><p>Membantu Anda memilih, memesan, dan mengurus pembelian mobil Toyota baru, baik tunai, kredit, maupun tukar tambah.</p></div>
 <div><h3>Jelajahi</h3><a href="index.html#mobil">Daftar mobil</a><a href="index.html#promo">Promo</a><a href="index.html#kredit">Simulasi kredit</a><a href="index.html#cara">Cara membeli</a><a href="index.html#artikel">Artikel</a></div>
 <div><h3>Layanan</h3><button data-w="test">Test drive</button><button data-w="tukar">Tukar tambah</button><button data-w="servis">Booking servis</button><button data-w="aks">Aksesori</button></div>
@@ -45,56 +23,4 @@
 <div class="cp"><p>2026 © Sales Toyota Jaya. Website tenaga penjual, bukan situs resmi PT Toyota-Astra Motor. Toyota dan nama modelnya adalah merek dagang pemiliknya. Foto unit dan banner: materi Toyota. Foto lain: Unsplash.</p></div></div></footer>
 <div id="beli-bar"><div><span id="bt1"></span><b id="bt2"></b></div><button class="btn" id="minta2">Minta penawaran</button></div>
 <dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><div id="msg"></div><p class="note" id="dn">Di website jadi, tombol ini membuka WhatsApp sales dengan pesan di atas.</p><button class="btn" id="tutup">Tutup</button></dialog>
-<script>
-{
-// ===== GANTI DI SINI =====
-const WA='';  // nomor WhatsApp sales, format 628xxxxxxxxxx. Kosong = mode preview.
-const MOBIL='Innova Zenix Hybrid';
-// Harga CONTOH. s = urutan foto yang ditampilkan saat tipe dipilih.
-const TIPE=[{n:'G',k:'Hybrid EV',p:475500000,s:2},{n:'V',k:'Hybrid EV',p:517000000,s:0},{n:'Q',k:'Modellista',p:618400000,s:1}];
-const FOTO=[
-{im:'img/banner/zenix-v-hybrid.webp',a:'Innova Zenix Hybrid EV tipe V abu-abu, Rp517 juta'},
-{im:'img/banner/zenix-q-hybrid.webp',a:'Innova Zenix Hybrid EV tipe Q Modellista putih'},
-{im:'img/unit/innova-zenix-hybrid.webp',a:'Innova Zenix Hybrid putih dilihat dari depan',c:1}];
-const WARNA=[['Platinum White Pearl','#f4f4f1'],['Silver Metallic','#bfc3c7'],['Gray Metallic','#6d7075'],['Attitude Black','#17181a']];
-const RINGKAS=[['7 kursi','Tiga baris'],['1.987 cc','Mesin bensin'],['186 PS','Tenaga gabungan'],['e-CVT','Transmisi']];
-// Baris tabel: satu nilai = sama untuk semua tipe, tiga nilai = G, V, Q.
-const SPEK=[['Mesin','Bensin 1.987 cc dan motor listrik'],['Tenaga gabungan','186 PS'],['Transmisi','e-CVT'],['Panjang x lebar x tinggi','4.755 x 1.850 x 1.795 mm'],['Jarak sumbu roda','2.850 mm'],['Atap panoramic','Tidak ada','Ada','Ada'],['Captain seat dengan ottoman','Tidak ada','Tidak ada','Ada'],['Toyota Safety Sense','Tidak ada','Tidak ada','Ada']];
-const LAIN=[{n:'Innova Zenix',t:'MPV',p:437700000,im:'innova-zenix'},{n:'Kijang Innova',t:'MPV',p:417800000,im:'kijang-innova'},{n:'Veloz Hybrid',t:'Hybrid',p:303000000,im:'veloz'},{n:'Voxy',t:'Premium',p:632700000,im:'voxy'}];
-// =========================
-const $=i=>document.getElementById(i),rp=n=>'Rp'+Math.round(n).toLocaleString('id-ID');
-let t=1,w=0,tenor=5;
-const nama=()=>`Toyota ${MOBIL} tipe ${TIPE[t].n}`;
-const show=m=>{$('dt').textContent='Pesan WhatsApp siap dikirim';$('msg').textContent=m;$('msg').className='wa';$('dlg').showModal()};
-const wa=m=>WA?window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank','noopener'):show(m);
-$('cp').innerHTML=RINGKAS.map(r=>`<li><b>${r[0]}</b>${r[1]}</li>`).join('');
-$('mini').innerHTML=FOTO.map((f,i)=>`<button data-f="${i}" aria-label="Foto ${i+1}: ${f.a}"><img src="${f.im}" alt=""></button>`).join('');
-$('tp').innerHTML=TIPE.map((x,i)=>`<button type="button" data-t="${i}">Tipe ${x.n}<small>${x.k}</small></button>`).join('');
-$('wr').innerHTML=WARNA.map((x,i)=>`<button type="button" data-c="${i}" aria-label="${x[0]}" title="${x[0]}" style="background-color:${x[1]}"></button>`).join('');
-$('sm').innerHTML=TIPE.map((x,i)=>`<option value="${i}">Tipe ${x.n} ${x.k}, ${rp(x.p)}</option>`).join('');
-$('lain').innerHTML=LAIN.map(c=>`<article class="car"><b>${c.t}</b><div class="st"><img class="unit" src="img/unit/${c.im}.webp" alt="Toyota ${c.n}" width="312" height="180" loading="lazy"></div><div class="in"><h3>${c.n}</h3><p class="hg" style="margin:8px 0 12px"><small>Harga mulai</small>${rp(c.p)}</p><button class="btn o" data-m="${c.n}">Tanya mobil ini</button></div></article>`).join('');
-const tekan=(id,k)=>[...$(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',i==k));
-const foto=i=>{const f=FOTO[i],b=$('besar');b.src=f.im;b.alt=f.a;b.className=f.c?'kecil':'';tekan('mini',i)};
-const calc=()=>{const p=TIPE[t].p,b=$('bg').value/100,dp=p*$('dp').value/100,pk=p-dp,bu=pk*b*tenor,x=(pk+bu)/(tenor*12);
-$('dpv').textContent=$('dp').value+'%';$('bgv').textContent=(b*100).toLocaleString('id-ID')+'%';$('cic').textContent=rp(x);$('o1').textContent=rp(p);$('o2').textContent=rp(dp);$('o3').textContent=rp(pk);$('o4').textContent=rp(bu);
-$('ten').innerHTML=[1,2,3,4,5,6,7,8].map(y=>`<button type="button" data-y="${y}" aria-label="${y} tahun" aria-pressed="${y==tenor}">${y}</button>`).join('');return{dp,x}};
-const tipe=i=>{t=+i;const p=TIPE[t].p;tekan('tp',t);$('sm').value=t;$('hr').textContent=$('bt2').textContent=rp(p);$('bt1').textContent='Zenix Hybrid tipe '+TIPE[t].n;
-$('ci').innerHTML=`Cicilan sekitar <b>Rp${(p*.75*1.25/60/1e6).toLocaleString('id-ID',{maximumFractionDigits:1})} juta</b>/bulan. Uang muka 25%, tenor 5 tahun, bunga flat 5%. <a href="#kredit">Ubah hitungan</a>`;
-$('tabel').innerHTML=`<thead><tr><th scope="col">Spesifikasi</th>${TIPE.map((x,k)=>`<th scope="col"${k==t?' class="on"':''}>Tipe ${x.n}</th>`).join('')}</tr></thead><tbody>${[['Harga contoh',...TIPE.map(x=>'Rp'+(x.p/1e6).toLocaleString('id-ID')+' juta')],...SPEK].map(r=>`<tr><th scope="row">${r[0]}</th>${r.length>2?r.slice(1).map((v,k)=>`<td${k==t?' class="on"':''}>${v}</td>`).join(''):`<td colspan="3">${r[1]}</td>`}</tr>`).join('')}</tbody>`;calc()};
-const warna=i=>{w=+i;tekan('wr',w);$('wn').textContent=WARNA[w][0]};
-tipe(1);warna(0);foto(0);
-$('mini').onclick=e=>{const b=e.target.closest('button');if(b)foto(+b.dataset.f)};
-$('tp').onclick=e=>{const b=e.target.closest('button');if(b){tipe(b.dataset.t);foto(TIPE[t].s)}};
-$('wr').onclick=e=>{const b=e.target.closest('button');if(b)warna(b.dataset.c)};
-$('sm').oninput=e=>{tipe(e.target.value);foto(TIPE[t].s)};
-['dp','bg'].forEach(i=>$(i).oninput=calc);
-$('ten').onclick=e=>{const y=e.target.dataset.y;if(y){tenor=+y;calc();document.querySelector(`[data-y="${y}"]`).focus()}};
-$('minta').onclick=$('minta2').onclick=()=>wa(`Halo Sales Toyota Jaya, saya tertarik dengan ${nama()}.\nWarna: ${WARNA[w][0]}\nMohon info harga dan stoknya.`);
-$('kirim').onclick=()=>{const{dp,x}=calc();wa(`Halo Sales Toyota Jaya, saya ingin kredit ${nama()}.\nUang muka: ${rp(dp)}\nTenor: ${tenor} tahun\nPerkiraan cicilan: ${rp(x)} per bulan\nMohon hitungan resminya.`)};
-const PESAN={chat:()=>`Halo Sales Toyota Jaya, saya ingin bertanya tentang ${nama()}.`,test:()=>`Halo Sales Toyota Jaya, saya ingin test drive ${nama()}.\nHari dan jam:`,tukar:()=>`Halo Sales Toyota Jaya, saya ingin tukar tambah ke ${nama()}.\nMobil lama:\nTahun:\nKilometer:`,servis:()=>'Halo Sales Toyota Jaya, saya ingin booking servis.\nMobil dan tahun:\nHari dan jam:',aks:()=>`Halo Sales Toyota Jaya, saya ingin bertanya tentang aksesori ${MOBIL}.`};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-w],[data-m]');if(b)wa(b.dataset.w?PESAN[b.dataset.w]():`Halo Sales Toyota Jaya, saya tertarik dengan Toyota ${b.dataset.m}. Mohon info harga dan stoknya.`)});
-$('tutup').onclick=()=>$('dlg').close();
-const men=o=>{$('nav').classList.toggle('open',o);$('menu').setAttribute('aria-expanded',o)};
-$('menu').onclick=()=>men(!$('nav').classList.contains('open'));$('nav').onclick=()=>men(false);
-}
-</script></body></html>
+<script src="data.js"></script><script src="detail.js"></script></body></html>
