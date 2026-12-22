@@ -32,7 +32,7 @@ header .btn{min-height:44px;padding:6px 16px;font-size:15px;white-space:nowrap}
 #menu{display:none}
 .ban{padding:24px 0 8px}.ban .w{max-width:994px}
 .slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.slides::-webkit-scrollbar{display:none}
-#slides{border-radius:12px}
+#slides,#hero{border-radius:12px}#hero button{flex:0 0 100%;scroll-snap-align:start;border:0;padding:0;background:var(--fog);cursor:pointer}#hero img{width:100%;height:auto}#hero :focus-visible{outline-offset:-4px}
 .slide{position:relative;flex:0 0 100%;scroll-snap-align:start;aspect-ratio:2.25;display:grid;grid-template-columns:47% 1fr;align-items:center;color:#fff;overflow:hidden;background:linear-gradient(115deg,#8d0711,#d81a28 60%,#ef4a50)}
 .slide>*{position:relative}.slide .t{padding:20px 0 20px 40px}
 .slide h2{color:#fff;font-size:clamp(28px,4vw,46px);line-height:1.06}.slide p{margin:12px 0 18px;font-size:17px;line-height:1.45}
@@ -136,7 +136,7 @@ body:has(#nl-badge-frame) #wa{bottom:80px}
 <button class="btn o" data-w="test">Test drive</button><button class="btn" data-w="chat">Chat sales</button>
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button></div></header>
 <main id="atas">
-<section class="ban" aria-label="Banner promo"><div class="w"><div class="slides" id="slides"></div><div class="dots" id="dots" role="group" aria-label="Pilih banner"></div></div></section>
+<section class="ban" aria-label="Banner utama"><div class="w"><div class="slides" id="hero"></div><div class="dots" id="hdots" role="group" aria-label="Pilih banner"></div></div></section>
 <section style="padding-block:0 36px"><div class="w ik" id="ik"></div></section>
 <section class="prod" id="mobil"><div class="w"><div class="mid"><h1>Mobil Toyota baru di Sales Toyota Jaya</h1><p class="soft">Pilih mobil, lihat harga mulai, lalu minta penawaran langsung ke sales.</p></div>
 <div id="cars" aria-live="polite"></div><div class="mid"><button class="btn" id="more">Lihat mobil lainnya</button><p class="note" style="margin-top:18px">Harga contoh dari kisaran OTR Jakarta 2026 di situs otomotif. Tipe dan warna di foto dapat berbeda dari harga mulai. Cicilan memakai uang muka 25%, tenor 5 tahun, dan bunga flat 5%.</p></div></div></section>
@@ -145,7 +145,7 @@ body:has(#nl-badge-frame) #wa{bottom:80px}
 <section class="lay"><div class="w"><div class="mid"><h2>Lebih mudah pindah ke Toyota baru</h2><p class="soft">Coba mobilnya dulu, dan gunakan mobil lama sebagai uang muka.</p></div><div class="two">
 <article><img src="img/testdrive.jpg" alt="Toyota Corolla putih di jalan tepi laut" loading="lazy"><div><h3>Test drive sebelum memutuskan</h3><p class="soft">Pilih mobil dan waktunya. Kami cek ketersediaan unit untuk Anda.</p><button class="btn o p" data-w="test">Jadwalkan test drive</button></div></article>
 <article><img src="img/tukar.jpg" alt="Toyota RAV4 abu-abu dilihat dari depan" loading="lazy"><div><h3>Tukar tambah mobil lama</h3><p class="soft">Kirim merek, tahun, kilometer, dan foto mobil untuk ditaksir.</p><button class="btn o p" data-w="tukar">Minta taksiran</button></div></article></div></div></section>
-<section id="promo"><div class="w pro"><div class="l"><h2>Promo Toyota bulan ini</h2><p class="soft">Pilih promo, lalu tanyakan syarat dan masa berlakunya ke sales kami.</p><button class="btn p" data-w="promo">Tanya semua promo</button><p class="note">Angka dan periode promo adalah contoh.</p></div><div id="pl"></div></div></section>
+<section id="promo"><div class="ban" style="padding:0 0 20px"><div class="w"><div class="slides" id="slides"></div><div class="dots" id="dots" role="group" aria-label="Pilih promo"></div></div></div><div class="w pro"><div class="l"><h2>Promo Toyota bulan ini</h2><p class="soft">Pilih promo, lalu tanyakan syarat dan masa berlakunya ke sales kami.</p><button class="btn p" data-w="promo">Tanya semua promo</button><p class="note">Angka dan periode promo adalah contoh.</p></div><div id="pl"></div></div></section>
 <section class="sim" id="kredit"><div class="w"><div class="l"><h2>Simulasi kredit mobil Toyota</h2>
 <div class="f"><label for="sm">Mobil</label><select id="sm"></select></div>
 <div class="f"><div><label for="dp">Uang muka</label><span id="dpv"></span></div><input type="range" id="dp" min="15" max="70" step="5" value="25"></div>
@@ -160,7 +160,7 @@ body:has(#nl-badge-frame) #wa{bottom:80px}
 <footer id="tentang"><details open><summary>Tentang kami</summary><div><p>Sales Toyota Jaya membantu Anda memilih, memesan, dan mengurus pembelian mobil Toyota baru, baik tunai, kredit, maupun tukar tambah.</p></div></details>
 <details><summary>Cara membeli</summary><div><p>Konsultasikan kebutuhan dan anggaran, pilih tipe dan warna, lalu tanda tangani surat pemesanan. Setelah pembayaran atau kredit disetujui, periksa mobil bersama sales saat serah terima.</p></div></details>
 <details><summary>Tanya jawab</summary><div><p><b>Berkas kredit apa yang diperlukan?</b> Umumnya KTP pemohon dan pasangan, Kartu Keluarga, NPWP, bukti penghasilan, dan rekening koran tiga bulan terakhir.</p><p><b>Apakah harga sudah termasuk surat-surat?</b> Harga OTR sudah termasuk STNK, BPKB, dan pelat nomor. Besarnya berbeda di setiap daerah.</p></div></details>
-<div class="ad"><div class="w"><strong>Sales Toyota Jaya</strong><p>Jl. Contoh Raya No. 88, Jakarta Selatan 12000<br>Telepon (021) 555-0188<br>Email halo@contoh.id<br>Instagram, TikTok, dan Facebook: @salestoyotajaya (contoh)</p><p class="note">Website tenaga penjual, bukan situs resmi PT Toyota-Astra Motor. Toyota dan nama modelnya adalah merek dagang pemiliknya. Foto unit: materi Toyota. Foto lain: Unsplash.</p></div></div>
+<div class="ad"><div class="w"><strong>Sales Toyota Jaya</strong><p>Jl. Contoh Raya No. 88, Jakarta Selatan 12000<br>Telepon (021) 555-0188<br>Email halo@contoh.id<br>Instagram, TikTok, dan Facebook: @salestoyotajaya (contoh)</p><p class="note">Website tenaga penjual, bukan situs resmi PT Toyota-Astra Motor. Toyota dan nama modelnya adalah merek dagang pemiliknya. Foto unit dan banner: materi Toyota. Foto lain: Unsplash.</p></div></div>
 <div class="cp">2026 © Sales Toyota Jaya</div></footer>
 <aside id="side" aria-label="Pintasan"><button id="hd" aria-expanded="true">Tutup</button><a href="#kredit">Simulasi kredit</a><button data-w="test">Test drive</button><button data-w="servis">Booking servis</button><button data-w="tukar">Tukar tambah</button></aside>
 <button class="btn" id="wa" data-w="chat">WhatsApp</button>
@@ -183,7 +183,13 @@ const CARS=[
 {n:'Alphard XE',t:'Premium',p:1288000000,d:'Bensin 2.5L',img:'img/unit/alphard-xe.webp'},
 {n:'Alphard XE Hybrid',t:'Premium',p:1388000000,d:'Hybrid 2.5L',img:'img/unit/alphard-xe-hybrid.webp'},
 {n:'Vellfire Hybrid',t:'Premium',p:1872800000,d:'Hybrid 2.5L',img:'img/unit/vellfire.webp'}];
-// Banner atas (CONTOH). m = urutan mobil di CARS, dimulai dari 0; boleh lebih dari satu.
+// Slider utama: gambar banner resmi. m = nama mobil untuk pesan WhatsApp, a = keterangan gambar.
+const HERO=[
+{im:'img/banner/zenix-v-hybrid.webp',m:'Innova Zenix V Hybrid EV',a:'New Kijang Innova Zenix Hybrid EV tipe V, Rp517 juta. Harga OTR DKI Jakarta, Jawa Barat, dan Banten, dapat berubah sewaktu-waktu.'},
+{im:'img/banner/land-cruiser.webp',m:'Land Cruiser',a:'Land Cruiser, King of the World. Tersedia dalam pilihan tipe Diesel dan Hybrid EV.'},
+{im:'img/banner/land-cruiser-fj.webp',m:'Land Cruiser FJ',a:'All New Land Cruiser FJ, Your Freedom and Joy.'},
+{im:'img/banner/zenix-q-hybrid.webp',m:'Innova Zenix Q Hybrid EV Modellista',a:'New Kijang Innova Zenix Hybrid EV tipe Q Modellista, Everyone Everywhere All in One.'}];
+// Slider promo (CONTOH). m = urutan mobil di CARS, dimulai dari 0; boleh lebih dari satu.
 const BANNER=[
 {h:'Promo Toyota akhir tahun',p:'Uang muka ringan dan bonus aksesori untuk pemesanan bulan ini.',k:['DP mulai 15%','Bunga mulai 2,9%'],m:[7,2,0]},
 {h:'Avanza untuk keluarga',p:'7 kursi, irit, dan siap untuk perjalanan jauh.',k:['DP mulai Rp36 juta','Gratis kaca film'],m:[0]},
@@ -217,8 +223,8 @@ let tenor=5,all=false;
 const show=(t,m,w)=>{$('dt').textContent=t;$('msg').textContent=m;$('msg').className=w?'wa':'';$('dn').hidden=!w;$('dlg').showModal()};
 const wa=m=>WA?window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank','noopener'):show('Pesan WhatsApp siap dikirim',m,1);
 $('ik').innerHTML=IK.map(([n,g,s])=>{const b=`<span><svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg></span>${n}`;return g[0]=='#'?`<a href="${g}">${b}</a>`:`<button data-w="${g}">${b}</button>`}).join('');
+$('hero').innerHTML=HERO.map((q,i)=>`<button data-h="${i}"><img src="${q.im}" alt="${q.a}" width="1293" height="628"></button>`).join('');
 $('slides').innerHTML=BANNER.map((q,i)=>`<div class="slide"><div class="t"><h2>${q.h}</h2><p>${q.p}</p><div class="chips">${q.k.map(k=>`<span>${k}</span>`).join('')}</div><button class="btn" data-b="${i}">Tanya promo ini</button><small>Contoh promo. Syarat mengikuti dealer.</small></div><div class="g n${q.m.length}">${q.m.map(pic).join('')}</div></div>`).join('');
-$('dots').innerHTML=BANNER.map((q,i)=>`<button data-g="${i}" aria-label="Banner ${i+1}: ${q.h}" aria-pressed="${!i}"><i></i></button>`).join('');
 $('pl').innerHTML=PROMO.map((q,i)=>`<button data-k="${i}">${pic(q.m)}<b>${q.h}</b><div class="m">${q.a}</div><em>${q.t}</em><span>Tanya syarat</span></button>`).join('');
 $('art').innerHTML=ART.map((a,i)=>`<article><div class="im"${a.im?` style="background-image:url(${a.im})"`:''}>${a.im?'':pic(a.m)}</div><div class="x"><span class="tgl">${a.d}</span><h3>${a.h}</h3><button data-r="${i}">Baca selengkapnya</button></div></article>`).join('');
 const ini=n=>n.split(' ').map(x=>x[0]).join('');
@@ -242,14 +248,16 @@ else{$('sm').value=i;calc();$('kredit').scrollIntoView()}};
 ['sm','dp','bg'].forEach(i=>$(i).oninput=calc);
 $('ten').onclick=e=>{const y=e.target.dataset.y;if(y){tenor=+y;calc();document.querySelector(`[data-y="${y}"]`).focus()}};
 $('kirim').onclick=()=>{const{c,dp,x}=calc();wa(`Halo Sales Toyota Jaya, saya ingin kredit Toyota ${c.n}.\nUang muka: ${rp(dp)}\nTenor: ${tenor} tahun\nPerkiraan cicilan: ${rp(x)} per bulan\nMohon hitungan resminya.`)};
-document.addEventListener('click',e=>{const b=e.target.closest('[data-w],[data-b],[data-k],[data-r],[data-l],[data-t]');if(!b)return;const d=b.dataset;
-if(d.w)wa(PESAN[d.w]);else if(d.l)wa(`Halo Sales Toyota Jaya, saya ingin datang ke lokasi ${DEALER[d.l].n}. Mohon info jam bukanya.`);else if(d.t)wa(`Halo ${TIM[d.t].n.split(' ')[0]}, saya ingin bertanya tentang mobil Toyota.`);else if(d.r)show(ART[d.r].h,ART[d.r].b);else wa(`Halo Sales Toyota Jaya, saya tertarik dengan promo "${(d.b?BANNER[d.b]:PROMO[d.k]).h}". Mohon info syaratnya.`)});
-const sl=$('slides'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,go=(e,x)=>e.scrollTo({left:x,behavior:calm?'auto':'smooth'});
-const now=()=>Math.round(sl.scrollLeft/sl.clientWidth);
-$('dots').onclick=e=>{const g=e.target.closest('button');if(g){auto=false;go(sl,g.dataset.g*sl.clientWidth)}};
-sl.onscroll=()=>[...$('dots').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==now()));
-let auto=!calm;['pointerenter','pointerdown','focusin'].forEach(n=>sl.addEventListener(n,()=>auto=false));
-setInterval(()=>{if(auto&&!document.hidden)go(sl,(now()+1)%BANNER.length*sl.clientWidth)},6000);
+document.addEventListener('click',e=>{const b=e.target.closest('[data-w],[data-h],[data-b],[data-k],[data-r],[data-l],[data-t]');if(!b)return;const d=b.dataset;
+if(d.w)wa(PESAN[d.w]);else if(d.h)wa(`Halo Sales Toyota Jaya, saya tertarik dengan Toyota ${HERO[d.h].m}. Mohon info harga dan stoknya.`);else if(d.l)wa(`Halo Sales Toyota Jaya, saya ingin datang ke lokasi ${DEALER[d.l].n}. Mohon info jam bukanya.`);else if(d.t)wa(`Halo ${TIM[d.t].n.split(' ')[0]}, saya ingin bertanya tentang mobil Toyota.`);else if(d.r)show(ART[d.r].h,ART[d.r].b);else wa(`Halo Sales Toyota Jaya, saya tertarik dengan promo "${(d.b?BANNER[d.b]:PROMO[d.k]).h}". Mohon info syaratnya.`)});
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,go=(e,x)=>e.scrollTo({left:x,behavior:calm?'auto':'smooth'});
+const slider=(sl,dt,names,ms)=>{let auto=!calm;const now=()=>Math.round(sl.scrollLeft/sl.clientWidth);
+dt.innerHTML=names.map((n,i)=>`<button data-g="${i}" aria-label="Banner ${i+1}: ${n}" aria-pressed="${!i}"><i></i></button>`).join('');
+dt.onclick=e=>{const g=e.target.closest('button');if(g){auto=false;go(sl,g.dataset.g*sl.clientWidth)}};
+sl.onscroll=()=>[...dt.children].forEach((b,i)=>b.setAttribute('aria-pressed',i==now()));
+['pointerenter','pointerdown','focusin'].forEach(n=>sl.addEventListener(n,()=>auto=false));
+setInterval(()=>{if(auto&&!document.hidden)go(sl,(now()+1)%names.length*sl.clientWidth)},ms)};
+slider($('hero'),$('hdots'),HERO.map(q=>q.m),6000);slider($('slides'),$('dots'),BANNER.map(q=>q.h),7000);
 const ar=n=>{const a=$('art'),s=a.firstElementChild.offsetWidth+22,m=a.scrollWidth-a.clientWidth;go(a,n>0&&a.scrollLeft>m-8?0:n<0&&a.scrollLeft<8?m:a.scrollLeft+n*s)};
 $('pv').onclick=()=>ar(-1);$('nx').onclick=()=>ar(1);
 $('tutup').onclick=()=>$('dlg').close();
