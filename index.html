@@ -110,6 +110,9 @@ dialog{border:0;border-radius:12px;padding:26px;width:min(520px,calc(100vw - 32p
 .ik{gap:14px 8px}.ik>*{font-size:13px}.ik span{height:76px;margin-bottom:6px}.ik svg{width:42px;height:42px}
 #cars{gap:12px}.car{padding:34px 8px 4px}.car>b{left:6px;top:6px}.two,#pl{grid-template-columns:minmax(0,1fr)}#art article{flex-basis:88%}.hd{align-items:start;flex-direction:column}#pv{left:-8px}#nx{right:-8px}
 #ig div{padding:12px 10px}#ig b{font-size:16px}}
+/* Beri ruang untuk lencana Netlify di kanan bawah (hanya jika ada) */
+body:has(#nl-badge-frame) #wa{bottom:80px}
+@media(max-width:820px){body:has(#nl-badge-frame){padding-bottom:126px}body:has(#nl-badge-frame) #bar{padding-bottom:54px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <div class="demo">Preview desain. Harga, promo, nomor, dan alamat akan diganti dengan data asli.</div>
